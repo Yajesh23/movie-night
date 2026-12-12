@@ -22,7 +22,7 @@ ratings['rating'].value_counts().sort_index().plot(kind='bar')
 plt.xlabel('Rating')
 plt.ylabel('Count')
 plt.title('Distribution of Movie Ratings')
-plt.savefig('rating_distribution.png')
+plt.savefig('results/rating_distribution.png')
 
 #how many ratings each movie has received
 counts=ratings.groupby('movieId').size()
